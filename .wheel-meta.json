@@ -1,0 +1,18 @@
+{
+  "wheel_id": 134,
+  "structure": "umbrella",
+  "slug": "toowoombaseo-156",
+  "project": "google-business-profile-optimisation-toowoomba-fa1af278471ba",
+  "parent_t1_ref": "toowoombaseo-002",
+  "node_role": "buffer",
+  "money_target": "toowoombaseo.com.au",
+  "primary_kw": "google business profile optimisation toowoomba",
+  "intended_url": "https://google-business-profile-optimisation-toowoomba-fa1af278471ba.vercel.app/",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/google-business-profile-optimisation-toowoomba/",
+      "anchor": "google business profile optimisation toowoomba",
+      "rel": "follow"
+    }
+  ]
+}
